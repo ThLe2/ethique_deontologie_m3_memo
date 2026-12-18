@@ -60,7 +60,7 @@ footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 1
 @media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
 @media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}.tri .h,.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}@media(max-width:640px){.tri,.duo{grid-template-columns:1fr}}.enc,tr,.tri,.duo{break-inside:avoid}</style></head>
+td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}.tri .h,.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}@media(max-width:640px){.tri,.duo{grid-template-columns:1fr}}.enc,tr,.tri,.duo{break-inside:avoid}.src{font-size:13px;color:var(--gris-moyen);margin:26px 2px 0}@media print{h2{break-after:avoid;page-break-after:avoid}.carte{box-shadow:none}.carte>*:first-child{break-before:avoid}.carte,ol.q,table,.src{break-inside:avoid}td:first-child{white-space:normal!important;width:26%}footer{break-before:avoid;margin-top:14px}.src{margin-top:14px}}</style></head>
 <body>
 <header class="bandeau"><div class="wrap">
  <div class="chapitre">Éthique et déontologie <span>/</span> Module 3</div><h1>La lutte contre la corruption</h1><p class="sous">Fiche mémo — corruption active et passive, trafic d'influence, Sapin II, cadeaux, lanceur d'alerte</p>
@@ -84,15 +84,15 @@ td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-t
 <h2><span class="num">3 ·</span>Les sanctions</h2>
 <div class="carte">
 <table><thead><tr><th></th><th>Personne physique</th><th>Personne morale</th></tr></thead><tbody>
-<tr><td>Corruption et trafic d'influence <b>publics</b></td><td><b>10 ans</b> et <b>1 000 000 €</b>, ou le double du produit de l'infraction</td><td>Amende quintuple : <b>5 000 000 €</b>, ou dix fois le produit</td></tr>
-<tr><td>Corruption <b>privée</b> et trafic d'influence entre particuliers</td><td><b>5 ans</b> et <b>500 000 €</b>, ou le double du produit</td><td>Amende quintuple : <b>2 500 000 €</b>, ou dix fois le produit</td></tr>
+<tr><td>Corruption et trafic d'influence <b>publics</b></td><td><b><span data-x="corruption_publique_ans">10</span> ans</b> et <b><span data-x="corruption_publique_amende">1 000 000</span> €</b>, ou le double du produit de l'infraction</td><td>Amende quintuple : <b><span data-x="corruption_publique_amende*5">5 000 000</span> €</b>, ou dix fois le produit</td></tr>
+<tr><td>Corruption <b>privée</b> et trafic d'influence entre particuliers</td><td><b><span data-x="corruption_privee_ans">5</span> ans</b> et <b><span data-x="corruption_privee_amende">500 000</span> €</b>, ou le double du produit</td><td>Amende quintuple : <b><span data-x="corruption_privee_amende*5">2 500 000</span> €</b>, ou dix fois le produit</td></tr>
 <tr><td>Peines complémentaires</td><td>Interdiction d'exercer, inéligibilité, confiscation</td><td>Exclusion des marchés publics, programme de mise en conformité sous contrôle de l'AFA</td></tr>
 </tbody></table>
-<p>Pour l'entreprise, la <b>convention judiciaire d'intérêt public</b> (CJIP) évite le procès en échange d'une amende pouvant atteindre <b>30 % du chiffre d'affaires</b> annuel moyen et d'un programme de mise en conformité.</p>
+<p>Pour l'entreprise, la <b>convention judiciaire d'intérêt public</b> (CJIP) évite le procès en échange d'une amende pouvant atteindre <b><span data-x="cjip_ca_pct*100">30</span> % du chiffre d'affaires</b> annuel moyen et d'un programme de mise en conformité.</p>
 </div>
 <h2><span class="num">4 ·</span>La loi Sapin II</h2>
 <div class="carte">
-<div class="enc"><span class="t">LOI N° 2016-1691 DU 9 DÉCEMBRE 2016, ART. 17</span>Les sociétés d'au moins <b>500 salariés</b> (ou appartenant à un groupe de cette taille) et dont le chiffre d'affaires dépasse <b>100 M€</b> doivent mettre en œuvre <b>8 mesures</b> de prévention. Contrôle : l'<b>Agence française anticorruption</b> (AFA).</div>
+<div class="enc"><span class="t">LOI N° 2016-1691 DU 9 DÉCEMBRE 2016, ART. 17</span>Les sociétés d'au moins <b><span data-x="sapin2_seuil_salaries">500</span> salariés</b> (ou appartenant à un groupe de cette taille) et dont le chiffre d'affaires dépasse <b><span data-x="sapin2_seuil_ca/1000000">100</span> M€</b> doivent mettre en œuvre <b>8 mesures</b> de prévention. Contrôle : l'<b>Agence française anticorruption</b> (AFA).</div>
 <table><thead><tr><th>Mesure</th><th>En pratique</th></tr></thead><tbody>
 <tr><td>1. Code de conduite</td><td>Intégré au règlement intérieur ; définit et illustre les comportements interdits.</td></tr>
 <tr><td>2. Dispositif d'alerte interne</td><td>Recueillir les signalements des salariés.</td></tr>
@@ -118,13 +118,21 @@ td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-t
 <h2><span class="num">6 ·</span>Le lanceur d'alerte</h2>
 <div class="carte">
 <div class="duo"><div><div class="h">Qui est protégé</div>Une personne physique qui signale, <b>sans contrepartie financière directe</b> et de <b>bonne foi</b>, un crime, un délit ou une violation de la loi (loi Sapin II, art. 6, modifiée par la loi n° 2022-401 du 21 mars 2022, dite loi Waserman).</div><div><div class="h">Comment il est protégé</div>Libre choix entre canal <b>interne</b> et canal <b>externe</b> (autorité compétente, Défenseur des droits) ; <b>confidentialité</b> de son identité ; nullité des <b>représailles</b> ; irresponsabilité civile et pénale sous conditions.</div></div>
-<p>Les entreprises d'au moins <b>50 salariés</b> doivent mettre en place une procédure interne de recueil des signalements. Faire obstacle à une alerte est puni d'<b>1 an</b> d'emprisonnement et de <b>15 000 €</b> d'amende.</p>
+<p>Les entreprises d'au moins <b><span data-x="alerte_seuil_salaries">50</span> salariés</b> doivent mettre en place une procédure interne de recueil des signalements. Faire obstacle à une alerte est puni d'<b><span data-x="alerte_obstacle_ans">1</span> an</b> d'emprisonnement et de <b><span data-x="alerte_obstacle_amende">15 000</span> €</b> d'amende.</p>
 </div>
-<h2><span class="num">7 ·</span>Ce qui tombe à l'examen</h2>
+<h2><span class="num">7 ·</span>À retenir</h2>
 <div class="carte">
-<ol class="q"><li>Corruption active = proposer ou céder ; passive = solliciter ou accepter.</li><li>Trafic d'influence : l'influence, réelle ou supposée, sur une autorité publique.</li><li>Le délit existe dès l'offre, même refusée, même par intermédiaire.</li><li>Publique : 10 ans et 1 M€ ; privée : 5 ans et 500 000 €.</li><li>Sapin II : 500 salariés et 100 M€ ; 8 mesures ; contrôle par l'AFA.</li><li>Lanceur d'alerte : canal interne ou externe au choix, confidentialité, pas de représailles.</li></ol>
+<ol class="q"><li>Corruption active = proposer ou céder ; passive = solliciter ou accepter.</li><li>Trafic d'influence : l'influence, réelle ou supposée, sur une autorité publique.</li><li>Le délit existe dès l'offre, même refusée, même par intermédiaire.</li><li>Publique : <span data-x="corruption_publique_ans">10</span> ans et <span data-x="corruption_publique_amende/1000000">1</span> M€ ; privée : <span data-x="corruption_privee_ans">5</span> ans et <span data-x="corruption_privee_amende">500 000</span> €.</li><li>Sapin II : <span data-x="sapin2_seuil_salaries">500</span> salariés et plus de <span data-x="sapin2_seuil_ca/1000000">100</span> M€ ; 8 mesures ; contrôle par l'AFA.</li><li>Lanceur d'alerte : canal interne ou externe au choix, confidentialité, pas de représailles.</li></ol>
 </div>
 
+<p class="src"><b>Sources consultées le 18 décembre 2026.</b> Code pénal, art. 432-11, 445-1 et 445-2 · loi n° 2016-1691 du 9 décembre 2016, art. 17. Les autres textes applicables sont cités au fil de la fiche.</p>
 <footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
 </div>
+<script>
+/* Montants et délais lus dans les paramètres du LMS ; à défaut, valeurs inscrites dans la page. */
+(function(){var P={"alerte_obstacle_amende": 15000, "alerte_obstacle_ans": 1, "alerte_seuil_salaries": 50, "cjip_ca_pct": 0.3, "corruption_privee_amende": 500000, "corruption_privee_ans": 5, "corruption_publique_amende": 1000000, "corruption_publique_ans": 10, "sapin2_seuil_ca": 100000000, "sapin2_seuil_salaries": 500},U="https://ibkvyjlglwufxvzxnysa.supabase.co/rest/v1/parametres_parcours?select=cle,valeur&cle=in.("+Object.keys(P).join(",")+")&apikey=sb_publishable_xUfZHSOHf4TnBRRyzU_qJA_TcXIMSKX";
+function calc(){document.querySelectorAll("[data-x]").forEach(function(e){try{var v=new Function(Object.keys(P).join(","),"return ("+e.dataset.x+")").apply(null,Object.keys(P).map(function(k){return P[k];}));
+if(isFinite(v))e.textContent=Number(v.toFixed(4)).toLocaleString("fr-FR");}catch(x){}});}
+fetch(U).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(l){l.forEach(function(o){if(o.valeur!==null)P[o.cle]=Number(o.valeur);});calc();document.documentElement.setAttribute("data-param","ok");}).catch(function(){});})();
+</script>
 </body></html>
